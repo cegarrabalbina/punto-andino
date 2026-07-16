@@ -38,5 +38,155 @@ h1, h2, h3 {
     border-bottom: 2px solid #cda02d;
 }
 
-.navbar…
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #cda02d;
+    font-size: 1.6rem;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.navbar .logo img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #cda02d;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 20px;
+    font-family: 'poppins', sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #FFC107;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.6)), url('../PUNTO-ANDINO/imagenes/pasteles2.jpg') no-repeat center/cover;
+}
+
+.hero-content h1 {
+    color: #f7bd0f;
+    font-size: 60px; /* Desktop */
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.8);
+}
+
+.hero-content p {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    color: #f5f5f5;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: #c5910d;
+    color: #000;
+    padding: 15px 35px;
+    font-weight: 700;
+    font-size: 16px;
+    font-family: 'poppins', sans-serif;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 2px solid #000;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-cta:hover {
+    transform: translateY(-2px);
+    background-color: #a8770a;
+}
+
+/* ... tu resto de CSS igual ... */
+.products, .about, .testimonials, .footer { padding: 60px 5%; }
+.products h2, .about h2, .testimonials h2 { font-size: 2.5rem; margin-bottom: 40px; color: #FFC107; }
+.grid-products { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.card { background-color: #111; border: 1px solid #6D4C41; border-radius: 8px; padding: 30px; }
+.about-grid { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 30px; }
+.historia-box, .opiniones-box { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(197, 145, 13, 0.35); border-radius: 20px; padding: 35px; }
+.opinion-card { background: rgba(255, 255, 255, 0.08); border-left: 5px solid #FFC107; border-radius: 18px; padding: 24px; margin: 15px; text-align: left; }
+.combo-card { max-width: 300px; margin: 20px auto; border-radius: 15px; overflow: hidden; }
+.combo-card img { width: 100%; height: 400px; object-fit: cover; }
+.contenedor-combos{ display: flex; justify-content: center; gap: 30px; padding: 40px; flex-wrap: wrap; }
+.cta-box { text-align: center; padding: 60px 20px; background: #1a1a1a; margin: 50px 0; border-top: 3px solid #FFC107; }
+.cta-box h3 { color: #FFC107; font-size: 32px; margin-bottom: 10px; }
+.btn-pedir { background: #25d366; color: white; padding: 18px 50px; border-radius: 50px; font-size: 20px; font-weight: bold; text-decoration: none; display: inline-block; }
+
+/* --- RESPONSIVIDAD ARREGLADA --- */
+@media (max-width: 768px) {
+    body {
+        padding-top: 160px; /* más espacio porque el navbar crece */
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 5%;
+    }
+
+    .navbar .logo {
+        font-size: 1.3rem;
+    }
+    
+    .navbar .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .nav-links {
+        gap: 15px; /* menos espacio entre links */
+        flex-wrap: wrap; /* CLAVE: para que baje de línea */
+        justify-content: center;
+    }
+    
+    .nav-links a {
+        font-size: 16px; /* más chico */
+    }
+
+    .hero-content h1 {
+        font-size: 32px; /* antes 60px, ahora cabe */
+        top: 0;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-box p, .opinion-card p {
+        font-size: 16px; /* antes 25px era gigante */
+    }
+}
    
