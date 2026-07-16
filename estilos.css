@@ -1,0 +1,504 @@
+/* --- RESET GENERAL & VARIABLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #000000;
+    color: #6D4C41; /* Marrón sugerido */
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #FFFFFF; /* Blanco para contraste premium en títulos */
+    font-weight: 700;
+    text-align: center;
+}
+
+/* --- HEADER / NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background-color: #121212; /* Fondo oscuro para un look premium */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid #cda02d;
+}
+/*logo con imagen + texto*/
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #cda02d; /* Color de realce */
+    font-size: 1.6rem;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.navbar .logo img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #cda02d;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li {
+    margin: 0 ;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 20px;
+    font-family: 'poppins', sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    padding-bottom: 8px 0;
+}
+
+.nav-links a:hover {
+    color: #FFC107;
+    transform: scale(1.05);
+   /* border-bottom: 2px solid #FFC107;*/
+   
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.6)), url('../PUNTO-ANDINO/imagenes/pasteles2.jpg') no-repeat center center/cover; /* Reemplazar con foto del local */
+}
+
+.hero-content h1 {
+    position: relative;
+    color: #f7bd0f;
+    top: -80px;
+    font-size: 60px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.8); /* Sombra para mejorar legibilidad */
+}
+
+.hero-content p {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); /* Sombra para mejorar legibilidad */
+    color: #f5f5f5; /* Mayor legibilidad en el hero */
+}
+
+/* BOTÓN CTA GENERAL */
+.btn-cta {
+    display: inline-block;
+    background-color: #c5910d;
+    color: #000;
+    padding: 15px 35px;
+    font-weight: 700;
+    font-size: 16px;
+    font-family: 'poppins', sans-serif;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 2px solid #000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s, background-color 0.3s, box-shadow 0.3s;
+    letter-spacing: 0.5px;
+    -webkit-font-smoothing: antialiased;
+}
+
+.btn-cta:hover {
+    transform: translateY(-2px);
+    background-color: #a8770a;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* --- SECCIÓN PRODUCTOS / MENÚ --- */
+.products {
+    padding: 100px 5% 60px 5%;
+}
+
+.products h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #FFC107;
+}
+
+.grid-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: #111111;
+    border: 1px solid #6D4C41;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-placeholder {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #FFFFFF;
+}
+
+.card p {
+    font-size: 0.95rem;
+}
+
+/* --- SECCIÓN NOSOTROS --- */
+.about {
+    padding: 100px 5% 80px 5%;
+    background-color: #0f0f0f;
+}
+
+.about h2 {
+    font-size: 3rem;
+    margin-bottom: 45px;
+    color: #FFC107;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.historia-box,
+.opiniones-box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(197, 145, 13, 0.35);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.historia-box h3,
+.opiniones-box h3 {
+    font-size: 2rem;
+    color: #f7bd0f;
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+}
+
+.historia-box p {
+    font-size: 25px;
+    color: #f2e9db;
+    line-height: 1.8;
+}
+
+.opiniones-box {
+    display: grid;
+    gap: 18px;
+}
+
+.opinion-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    padding: 24px 28px;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+   
+}
+
+.opinion-card::before {
+    content: '“';
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    font-size: 3rem;
+    color: rgba(255, 193, 7, 0.35);
+    font-weight: 800;
+}
+
+.opinion-stars {
+    font-size: 20px;
+    color: #FFC107;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.opinion-separator {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(255, 193, 7, 0.35), transparent);
+    margin: 18px 0;
+}
+
+.opinion-card p {
+    color: #f7f0e8;
+    font-size: 25px ;
+    line-height: 1.7;
+    margin: 0;
+    padding-left: 44px;
+}
+
+.opinion-card span {
+    display: block;
+    color: #d9b865;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-align: right;
+}
+
+
+/* --- TESTIMONIOS Y SOBRE MÍ --- */
+.testimonials {
+    padding: 80px 5%;
+    background-color: #0a0a0a;
+}
+
+.testimonials h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.about-text {
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.quote-box {
+    max-width: 600px;
+    margin: 0 auto;
+    border-left: 4px solid #FFC107;
+    padding-left: 20px;
+    font-style: italic;
+}
+
+.quote-box blockquote {
+    font-size: 1.2rem;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.quote-box cite {
+    display: block;
+    color: #FFC107;
+    font-weight: 700;
+}
+
+/* --- FOOTER / CONTACTO --- */
+.footer {
+    background-color: #000000;
+    border-top: 1px solid #6D4C41;
+    padding: 60px 5% 20px 5%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-info h3 {
+    text-align: left;
+    color: #FFC107;
+    margin-bottom: 15px;
+}
+
+.footer-info p {
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #111111;
+    font-size: 0.85rem;
+}
+
+/* --- RESPONSIVIDAD (MÓVILES) --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        padding: 0;
+    }
+
+    .nav-links li {
+        margin: 0 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-info h3 {
+        text-align: center;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+
+    .historia-box,
+    .opiniones-box {
+        padding: 25px;
+    }
+
+    .historia-box h3,
+    .opiniones-box h3 {
+        font-size: 1.8rem;
+    }
+
+    .opinion-item {
+        padding: 18px 20px;
+    }
+}
+
+.logo-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid #cda02d;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo-text {
+    color: #cda02d;
+    font-size: 1.6rem;
+    font-weight: 900;
+}   
+
+.combo-card {
+    max-width: 300px;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.combo-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.contenedor-combos{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.combo-card:hover {
+    transform: translateY(-10px);
+}
+
+.opinion-card {
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    border-left: 5px solid #FFC107;
+    padding: 20px;
+    margin: 15px;
+}
+
+.cta-box {
+    text-align: center;
+    padding: 60px 20px;
+    background: #1a1a1a; /* fondo gris oscuro */
+    margin: 50px 0;
+    border-top: 3px solid #FFC107; /* línea amarilla arriba */
+}
+
+.cta-box h3 {
+    color: #FFC107; /* amarillo de tu marca */
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.cta-box p {
+    color: #e0e0e0;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn-pedir {
+    background: #25d366; /* verde de WhatsApp */
+    color: white; /* letra blanca */
+    padding: 18px 50px;
+    border-radius: 50px; /* bien redondito */
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+}
+
+.btn-pedir:hover {
+    transform: translateY(-3px) scale(1.05); /* efecto bonito */
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+}
+
+.btn-pedir i {
+    margin-right: 8px;
+    font-size: 24px;
+}
+   
