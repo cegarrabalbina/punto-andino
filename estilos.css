@@ -350,21 +350,40 @@ h1, h2, h3 {
 
 /* --- RESPONSIVIDAD (MÓVILES) --- */
 @media (max-width: 768px) {
+    body {
+        padding-top: 160px;
+    }
+
+    
+    
     .navbar {
-        flex-direction: column;
-        gap: 15px;
+       flex-direction: colum;
+        gap: 10px;
+        padding: 12px 3%;
     }
 
     .nav-links {
-        padding: 0;
+       gap: 12px; /*menos espacio entre palabras*/
+       flex-wrap: wrap; /*clave para q contacto baje a la segunda linea*/
+       justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+        letter-spacing: 0.5px;
     }
 
     .nav-links li {
-        margin: 0 10px;
+        margin: 0 5px;
     }
 
     .hero-content h1 {
-        font-size: 2rem;
+        font-size: 32px; /*el titulo gigante lo bajamos*/
+        top: 0;
+    }
+
+    .hero-content p {  
+        font-size: 18px;
     }
 
     .footer-content {
