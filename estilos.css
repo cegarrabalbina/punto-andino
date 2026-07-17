@@ -515,3 +515,44 @@ h1, h2, h3 {
     margin-right: 8px;
     font-size: 24px;
 }
+
+/* --- BOTON WHATSAPP FLOTANTE --- */
+.btn-whatsapp {
+    position: fixed; /* Se queda pegado en la pantalla */
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+    z-index: 9999; /* Arriba de todo */
+    transition: transform 0.3s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.1);
+}
+
+.btn-whatsapp img {
+    width: 35px;
+    height: 35px;
+}
+
+/* Para celular */
+@media (max-width: 768px) {
+    .btn-whatsapp {
+        width: 55px;
+        height: 55px;
+        bottom: 15px;
+        right: 15px;
+    }
+    .btn-whatsapp img {
+        width: 30px;
+        height: 30px;
+    }
+}
+
